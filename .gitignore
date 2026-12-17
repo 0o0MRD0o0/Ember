@@ -1,0 +1,27 @@
+# Local runtime data
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Downloaded models, llama.cpp runtime, logs, chat history and local settings
+models/
+runtime/
+logs/
+data/
+config.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Local build artifacts
+build/
+dist/
+*.spec

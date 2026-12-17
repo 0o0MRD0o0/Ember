@@ -1,0 +1,13 @@
+PySide6>=6.12,<7
+faster-whisper>=1.2,<2
+sounddevice>=0.5,<1
+numpy>=2.0,<3
+requests>=2.32,<3
+beautifulsoup4>=4.12,<5
+huggingface_hub>=0.34
+pyttsx3>=2.99
+edge-tts>=7,<8
+miniaudio>=1.60
+pywin32>=310
+pillow>=10
+psutil>=6
